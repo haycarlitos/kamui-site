@@ -23,7 +23,7 @@ export default function VideoLightbox({ game, onClose }: { game: Game | null; on
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.2 }}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#05052a]/90 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#000000]/90 p-4 backdrop-blur-sm"
           onClick={onClose}
           role="dialog"
           aria-label={`${game.title} video`}

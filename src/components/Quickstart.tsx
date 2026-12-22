@@ -53,7 +53,7 @@ export default function Quickstart() {
                 <span className="grid size-7 place-items-center rounded-full bg-[image:var(--k-gradient)] font-mono text-xs text-on-accent">{i + 1}</span>
                 <h3 className="font-semibold">{step.title}</h3>
               </div>
-              <pre className="mx-5 mt-4 overflow-x-auto rounded-[var(--radius-m)] bg-[#07072f] p-4 text-[13px] leading-relaxed text-[#e6e6f5] ring-1 ring-line"><code>{step.code}</code></pre>
+              <pre className="mx-5 mt-4 overflow-x-auto rounded-[var(--radius-m)] bg-[#000000] p-4 text-[13px] leading-relaxed text-[#e6e6f5] ring-1 ring-line"><code>{step.code}</code></pre>
               <p className="px-5 pb-5 pt-3 text-sm text-mute">{step.note}</p>
             </li>
           ))}

@@ -1,18 +1,19 @@
 @import 'tailwindcss';
 
-/* Kamui tokens, the same values the keychain's theme ships (keychain/theme/tokens.css). */
+/* Kamui tokens. Accent, ok, warn and type are the keychain's (keychain/theme/tokens.css); the
+   surfaces are near black, like Starknet's social presence, instead of the keychain's Infinite Blue. */
 :root {
   color-scheme: dark;
-  --k-bg: #0c0c4f;
-  --k-surface: #131360;
-  --k-surface-2: #1c1c84;
+  --k-bg: #0a0a0b;
+  --k-surface: #151517;
+  --k-surface-2: #202024;
   --k-ink: #fbfbfb;
-  --k-mute: #a1a1d6;
-  --k-line: #a1a1d638;
-  --k-line-strong: #a1a1d66b;
+  --k-mute: #a3a3ad;
+  --k-line: #ffffff1f;
+  --k-line-strong: #ffffff40;
   --k-accent: #ec796b;
   --k-accent-2: #d672ef;
-  --k-on-accent: #0c0c4f;
+  --k-on-accent: #0a0a0b;
   --k-gradient: linear-gradient(90deg, var(--k-accent) 0%, var(--k-accent-2) 100%);
   --k-ok: #90eac4;
   --k-warn: #fbf2b1;

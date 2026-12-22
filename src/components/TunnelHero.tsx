@@ -91,7 +91,7 @@ function TunnelCard({ card, progress, pointer, total, stage, onOpen }: {
     >
       <div className="relative h-full w-full overflow-hidden rounded-2xl bg-surface shadow-card ring-1 ring-white/15 transition-all duration-500 group-hover:ring-accent/70 group-focus-visible:ring-accent group-hover:shadow-[0_24px_64px_#ec796b40]">
         <img src={thumbnail(game)} alt="" draggable={false} loading="lazy" className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" />
-        <div className="absolute inset-0 flex flex-col justify-between bg-gradient-to-t from-[#05052a]/90 via-[#05052a]/10 to-transparent p-3 sm:p-4">
+        <div className="absolute inset-0 flex flex-col justify-between bg-gradient-to-t from-[#000000]/90 via-[#000000]/10 to-transparent p-3 sm:p-4">
           <div className="flex justify-between">
             {game.onStarknet ? (
               <span className="rounded-full bg-ok/20 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.15em] text-ok backdrop-blur">On Starknet</span>
@@ -143,7 +143,7 @@ export default function TunnelHero({ onOpen }: { onOpen: (game: Game) => void })
         style={{ perspective: stage.isMobile ? '900px' : '1200px', transformStyle: 'preserve-3d' }}
       >
         <div className="k-backdrop" />
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(#a1a1d61f_1px,transparent_1px)] [background-size:28px_28px] [mask-image:radial-gradient(ellipse_70%_70%_at_50%_50%,#000_60%,transparent_100%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(#ffffff14_1px,transparent_1px)] [background-size:28px_28px] [mask-image:radial-gradient(ellipse_70%_70%_at_50%_50%,#000_60%,transparent_100%)]" />
         <div className="pointer-events-none absolute h-[48vmin] w-[48vmin] rounded-full border border-accent/20" />
         <div className="pointer-events-none absolute h-[76vmin] w-[76vmin] rounded-full border border-dashed border-white/10" />
 

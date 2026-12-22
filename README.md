@@ -13,8 +13,8 @@ bun run build    # dist/
 bun run preview  # serves dist/
 ```
 
-Vite, React, Tailwind and framer-motion. Colours, type and radii come from the keychain's
-`theme/tokens.css` (see `src/index.css`). The Starknet logos under `src/assets/` are the brand kit
+Vite, React, Tailwind and framer-motion. Accent colours, type and radii come from the keychain's
+`theme/tokens.css`; the surfaces are near black (see `src/index.css`). The Starknet logos under `src/assets/` are the brand kit
 files as shipped; do not recolour or recompose them.
 
 ## Content
